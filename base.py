@@ -17,9 +17,11 @@ HOTMART = "https://hotmart.com/es/marketplace/especialista/hagsxd-david-montoya-
 EP2_YT = "https://youtu.be/4dMQZ1jf0EE"
 EP2_SP = "https://open.spotify.com/episode/0ygKKmSNsMLLXYjfmtAnuq"
 INSTAGRAM = "https://www.instagram.com/lacimadelalma"
+TIKTOK = "https://www.tiktok.com/@lacimadelalma"
 
 REDES = [
     ("Instagram", INSTAGRAM),
+    ("TikTok", TIKTOK),
     ("YouTube", EP2_YT),
     ("Spotify", EP2_SP),
     ("Hotmart", HOTMART),
