@@ -1,0 +1,57 @@
+/* Clan, Podcast, Conóceme y Contacto: piezas propias (mobile-first). */
+
+/* Clan · la ronda: seis lugares de línea fina alrededor del sello; el libre, en el acento */
+.ronda { position: relative; width: min(100%, 360px); aspect-ratio: 1; margin-inline: auto; }
+.ronda::before { content: ""; position: absolute; inset: 19%; border-radius: 50%; border: 1px solid var(--linea); }
+.ronda ul { list-style: none; margin: 0; padding: 0; }
+.ronda li { position: absolute; left: 50%; top: 50%; width: 23%; aspect-ratio: 1; margin: -11.5% 0 0 -11.5%; border-radius: 50%; background: var(--claro); border: 1px solid var(--tinta);
+  transform: rotate(calc(var(--i) * 60deg)) translateY(-165%) rotate(calc(var(--i) * -60deg)); display: grid; place-items: center; }
+.ronda li.libre { border: 1.5px dashed var(--acento); }
+.ronda li.libre span { font: 400 clamp(1.15rem, 4.6vw, 1.5rem)/1 var(--titulos); color: var(--acento); }
+.ronda img { position: absolute; left: 50%; top: 50%; width: 34%; transform: translate(-50%, -50%); border-radius: 50%; }
+
+/* Clan · David guiando un grupo: foto vertical entera, sin recorte de cabeza */
+.foto-oficia { margin: 0; max-width: 440px; margin-inline: auto; overflow: hidden; border-radius: 2px; }
+.foto-oficia img { width: 100%; height: auto; }
+
+/* Conóceme · su historia en fotos */
+.historia-fotos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; margin: 0; }
+.historia-fotos figure { margin: 0; }
+.historia-fotos img { width: 100%; height: 100%; object-fit: cover; aspect-ratio: 3 / 4; }
+.historia-fotos .ancha { grid-column: 1 / -1; }
+.historia-fotos .ancha img { aspect-ratio: 3 / 2; }
+.historia-fotos figcaption { font-size: .95rem; color: var(--suave); padding: .5rem .2rem 0; font-style: italic; }
+@media (min-width: 960px) {
+  .historia-fotos { grid-template-columns: 1.6fr 1fr 1fr; align-items: start; }
+  .historia-fotos .ancha { grid-column: auto; }
+  .historia-fotos .ancha img { aspect-ratio: 6 / 5; }
+}
+
+/* Podcast · el episodio como pantalla */
+.pantalla { display: block; border-radius: var(--radio); overflow: hidden; outline-offset: 6px; }
+.pantalla img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.pantalla:hover img { opacity: .92; }
+.episodio-texto { margin-top: 1.8rem; }
+.episodio-texto h2 { max-width: 16em; }
+.f-grafito .enlace-flecha { color: #ece9e2; }
+.f-grafito .lead { color: #ecebe6; }
+
+/* Conóceme · el audio como pieza */
+.audio h2 { font-size: clamp(1.7rem, 6.4vw, 2.4rem); margin-bottom: .3rem; }
+.audio p { margin-bottom: .4rem; }
+
+/* Contacto · el número grande */
+.numero { display: inline-block; font: 400 clamp(2.15rem, 11.4vw, 7rem)/1.05 var(--titulos); color: var(--tinta); text-decoration: none; white-space: nowrap; padding-block: .3rem; border-bottom: 2px solid currentColor; }
+.numero:hover { color: var(--acento); border-bottom-color: var(--acento); }
+.numero + .lead { margin-top: 1.4rem; }
+.f-amarillo .pasos p { color: var(--tinta); }
+.f-amarillo .pasos li::before { color: var(--acento); }
+@media (max-width: 639px) { .pantalla { margin-inline: calc(-1 * var(--lado)); border-radius: 0; } }
+@media (min-width: 960px) {
+  .f-grafito .episodio-texto { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 0 4rem; align-items: end; }
+  .f-grafito .episodio-texto .antetitulo, .f-grafito .episodio-texto h2 { grid-column: 1; }
+  .f-grafito .episodio-texto .lead, .f-grafito .episodio-texto .plataformas { grid-column: 2; }
+}
+.f-salvia .nota { color: var(--tinta); }
+.sobre-numero { font-size: clamp(1.5rem, 5.4vw, 2.2rem); margin-bottom: .2rem; }
+.tarjeta .enlace-flecha { align-self: flex-start; margin-top: auto; }

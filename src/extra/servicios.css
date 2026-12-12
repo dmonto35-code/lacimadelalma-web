@@ -1,0 +1,25 @@
+/* Piezas de Sanación, Espacios y Empresas (mobile-first, solo variables de la paleta). */
+
+/* Preguntas frecuentes: acordeón nativo con <details>. La fila entera es tocable (≥ 56 px). */
+.acordeon { border-top: 1px solid var(--linea); }
+.acordeon details { border-bottom: 1px solid var(--linea); }
+.acordeon summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 56px; padding: 1rem 0; cursor: pointer; list-style: none; }
+.acordeon summary::-webkit-details-marker { display: none; }
+.acordeon summary h3 { margin: 0; }
+/* Signo + que gira a × al abrir: dice qué cambió */
+.acordeon summary::after { content: "+"; flex: none; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--claro); color: var(--tinta); font: 400 1.6rem/1 var(--texto); }
+.acordeon details[open] summary::after { transform: rotate(45deg); }
+.acordeon summary:focus-visible { outline-offset: 4px; }
+.acordeon details p { margin: 0 0 1.3rem; padding-right: 2.6rem; }
+@media (prefers-reduced-motion: no-preference) {
+  .acordeon summary::after { transition: transform .2s ease; }
+}
+
+/* Frases grandes en una sola columna aunque estén dentro de .dos-col */
+@media (min-width: 960px) {
+  .frases.frases-una { display: block; }
+}
+
+/* Puente a otra página: una línea corta y el enlace-flecha, separados por una línea fina */
+.puente { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 1.5rem; margin-top: 2.2rem; padding-top: 1.6rem; border-top: 1px solid var(--linea); }
+.puente p { margin: 0; font-family: var(--titulos); font-size: clamp(1.3rem, 5vw, 1.7rem); line-height: 1.2; }
