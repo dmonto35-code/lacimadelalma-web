@@ -176,7 +176,7 @@ def logos():
 
 
 ESCALONES = {
-    "es": [("Base", "Habitarte"), ("Escalón 1", "Procesar el pasado y sanar"), ("Escalón 2", "Armonizar tus vínculos"),
+    "es": [("Base", "Habitarte"), ("Escalón 1", "Procesar el pasado y Sanar"), ("Escalón 2", "Armonizar tus vínculos"),
            ("Escalón 3", "Despertar tus dones"), ("Escalón 4", "Acompañar a otros")],
     "en": [("Base", "Inhabit yourself"), ("Step 1", "Process the past and heal"), ("Step 2", "Harmonize your bonds"),
            ("Step 3", "Awaken your gifts"), ("Step 4", "Accompany others")],
@@ -186,14 +186,14 @@ ESCALONES = {
 # Una línea que explica cada escalón (se muestra en Sanación Integral).
 ESCALONES_TXT = {
     "es": ["Volver a tu cuerpo y salir del piloto automático.",
-           "Soltar duelos y heridas de la infancia, y sanar tu autoestima.",
+           "Elaborar tus duelos, sanar tu autoestima y tus heridas de infancia, entre otras.",
            "Poner límites y dejar de cargar con todos.",
-           "Despertar tu intuición y confiar en tu energía.",
+           "Construir tu soberanía energética y activar tu poder sutil, para que lo que sientes de los demás no te desborde.",
            "Formarte como terapeuta para acompañar a otros."],
     "en": ["Coming back to your body and out of autopilot.",
-           "Letting go of grief and childhood wounds, and healing your self-esteem.",
+           "Working through your grief, healing your self-esteem and your childhood wounds, among others.",
            "Setting boundaries and no longer carrying everyone.",
-           "Awakening your intuition and trusting your energy.",
+           "Building your energetic sovereignty and activating your subtle power, so what you feel from others doesn't overwhelm you.",
            "Training as a therapist to accompany others."],
 }
 
