@@ -183,11 +183,30 @@ ESCALONES = {
 }
 
 
-def camino(idioma):
-    """Los escalones del método: suben de verdad (en celular cada uno se corre a la derecha)."""
+# Una línea que explica cada escalón (se muestra en Sanación Integral).
+ESCALONES_TXT = {
+    "es": ["Volver a tu cuerpo y salir del piloto automático.",
+           "Soltar duelos y heridas de la infancia, y sanar tu autoestima.",
+           "Poner límites y dejar de cargar con todos.",
+           "Despertar tu intuición y confiar en tu energía.",
+           "Formarte como terapeuta para acompañar a otros."],
+    "en": ["Coming back to your body and out of autopilot.",
+           "Letting go of grief and childhood wounds, and healing your self-esteem.",
+           "Setting boundaries and no longer carrying everyone.",
+           "Awakening your intuition and trusting your energy.",
+           "Training as a therapist to accompany others."],
+}
+
+
+def camino(idioma, con_texto=False):
+    """Los escalones del método: suben de verdad (en celular cada uno se corre a la derecha).
+    con_texto=True agrega la línea que explica cada escalón."""
     colores = ["var(--claro)", "var(--menta)", "var(--salvia)", "var(--amarillo)", "var(--durazno)"]
-    return '<ol class="camino">' + "".join(
-        f'<li style="--c:{colores[n]}"><span class="num">{a}</span><h3>{b}</h3></li>'
+    txt = ESCALONES_TXT[idioma] if con_texto else [""] * 5
+    clase = "camino con-texto" if con_texto else "camino"
+    return f'<ol class="{clase}">' + "".join(
+        f'<li style="--c:{colores[n]}"><span class="num">{a}</span><h3>{b}</h3>'
+        + (f"<p>{txt[n]}</p>" if txt[n] else "") + "</li>"
         for n, (a, b) in enumerate(ESCALONES[idioma])
     ) + "</ol>"
 
@@ -220,13 +239,15 @@ def portada(ante, titulo, lead, foto=None, alt="", clase="", acciones="{{WA}}", 
 """
 
 
-def cierre(titulo, texto, foto, alt, boton="{{WA}}", posicion="center 30%"):
-    """Lámina final: foto + llamado a escribir por WhatsApp, sobre durazno."""
+def cierre(titulo, texto, foto, alt, boton="{{WA}}", posicion="center 30%", antes=""):
+    """Lámina final: foto + llamado a escribir por WhatsApp, sobre durazno.
+    antes: HTML opcional encima del título (por ejemplo, una cita de David)."""
     return f"""
 <section class="cierre">
   <div class="envoltura">
     <div class="foto"><img src="{{{{A:img/{foto}.webp}}}}" alt="{alt}" width="1000" height="1000" loading="lazy" style="object-position:{posicion}"></div>
     <div class="texto">
+      {antes}
       <h2>{titulo}</h2>
       <p class="lead">{texto}</p>
       <div class="acciones">{boton}</div>

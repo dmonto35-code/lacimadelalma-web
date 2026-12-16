@@ -45,6 +45,8 @@ _T = {
         "cuerpos_p": "Trabajo con lectura energética, terapia somática, resignificación, reiki, cristales y sonido, y a veces con lo que traes de otras vidas. Te guío para que tú tengas la autoridad sobre tu vida.",
         "foto_alt": "Manos de David sosteniendo un cuenco tibetano durante una sesión",
         "proceso_h": "Así es el proceso",
+        "camino_h": "El camino tiene un orden",
+        "camino_lead": "Nadie sube al mismo ritmo. Empiezas en el escalón donde estás hoy, y a veces toca volver a uno anterior, y está bien.",
         "pasos": [("Conversación consciente", "Fijamos tu intención."),
                   ("Lectura energética", "Chakras, aura y cuerpos sutiles."),
                   ("Tu plan, de obsequio", "Lo diseñamos juntos."),
@@ -71,6 +73,8 @@ _T = {
         "cuerpos_p": "I work with energy reading, somatic therapy, reframing, reiki, crystals and sound, and sometimes with what you bring from other lives. I guide you so that you hold the authority over your life.",
         "foto_alt": "David's hands holding a Tibetan singing bowl during a session",
         "proceso_h": "How the process works",
+        "camino_h": "The path has an order",
+        "camino_lead": "Nobody climbs at the same pace. You start on the step where you are today, and sometimes you go back to an earlier one, and that's fine.",
         "pasos": [("A conscious conversation", "We set your intention."),
                   ("Energy reading", "Chakras, aura and subtle bodies."),
                   ("Your plan, as a gift", "We design it together."),
@@ -115,6 +119,13 @@ def _cuerpo(i):
   <div class="envoltura">
     <h2>{t["proceso_h"]}</h2>
     <ol class="pasos cuatro">{pasos}</ol>
+  </div>
+</section>
+
+<section class="f-claro">
+  <div class="envoltura">
+    <div class="cabeza"><h2>{t["camino_h"]}</h2><p class="lead">{t["camino_lead"]}</p></div>
+    {camino(i, con_texto=True)}
   </div>
 </section>
 

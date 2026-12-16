@@ -1,0 +1,19 @@
+/* Inicio recortado (16/12): frases que abren WhatsApp, pasos dentro del destacado,
+   «Otros caminos» en dos columnas, cita sobre el cierre. Escalera con texto en Sanación. */
+.frases.tocables a { color: inherit; text-decoration: none; display: block; position: relative; padding-right: 2.2rem; }
+.frases.tocables a::after { content: "→"; position: absolute; right: 0; top: 50%; transform: translateY(-50%); font-family: var(--texto, sans-serif); font-size: 1.1rem; opacity: .55; transition: transform .25s ease, opacity .25s ease; }
+.frases.tocables a:hover, .frases.tocables a:focus-visible { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 6px; }
+.frases.tocables a:hover::after { opacity: 1; transform: translate(4px, -50%); }
+.frases-pista { margin: 0; font-style: italic; opacity: .75; }
+.destacado .pasos h3 { font-size: clamp(1.25rem, 4.5vw, 1.5rem); }
+.destacado .pasos { grid-template-columns: 1fr; gap: 0; border-top: 1px solid var(--linea); margin: 1rem 0 1.4rem; }
+.destacado .pasos li { grid-template-columns: 3.2rem 1fr; border-top: 0; border-bottom: 1px solid var(--linea); padding: 1rem 0; }
+.destacado .pasos li::before { grid-row: span 2; margin: 0; font-size: 2.2rem; }
+.cita-cierre { margin: 0 0 2rem; font-family: var(--titulos); font-size: clamp(1.15rem, 3.6vw, 1.45rem); line-height: 1.3; color: #c9c6bf; max-width: 26em; }
+.cita-cierre footer { margin-top: .5rem; font-family: var(--texto, inherit); font-size: .85rem; letter-spacing: .08em; text-transform: uppercase; opacity: .8; }
+.cita-cierre footer::before { content: "— "; }
+.camino.con-texto p { margin: .35rem 0 0; font-size: .95rem; line-height: 1.4; opacity: .85; }
+@media (min-width: 960px) {
+  .indice.filas.cuatro { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .camino.con-texto li { min-height: calc(190px + var(--i) * 52px); }
+}
