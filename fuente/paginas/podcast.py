@@ -75,7 +75,7 @@ PAGINA = {
         "cuerpo": portada(
             "",
             "Tu Punto Medio, el podcast",
-            "Conversaciones sobre emociones y energía, para escuchar donde estés.",
+            "SIEMPRE que entras en sufrimiento es porque te alejaste del punto medio. De eso hablamos aquí, con invitados y sin filtro.",
             "manos-cuenco", "Manos de David tocando un cuenco tibetano", clase="papel",
             acciones='<a class="enlace-flecha" href="#ultimo-episodio">Ver el último episodio</a>',
             posicion="center 45%")
@@ -100,7 +100,7 @@ PAGINA = {
         "cuerpo": portada(
             "",
             "Tu Punto Medio, the podcast",
-            "Conversations about emotions and energy, to listen to wherever you are. In Spanish.",
+            "Whenever you fall into suffering, it's ALWAYS because you strayed from the middle point. That's what we talk about here, with guests and no filter. In Spanish.",
             "manos-cuenco", "David's hands playing a Tibetan singing bowl", clase="papel",
             acciones='<a class="enlace-flecha" href="#latest-episode">Watch the latest episode</a>',
             posicion="center 45%")

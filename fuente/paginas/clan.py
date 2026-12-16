@@ -31,7 +31,7 @@ PAGINA = {
         "cuerpo": portada(
             "",
             "El Clan: sanar en grupo, sin perderte",
-            "Clases y círculos para almas empáticas. Grupos pequeños a propósito. La lista de espera está abierta.",
+            "Si te interesa el misticismo, comprender la mecánica de tu energía, el conocimiento ancestral y conocerte de forma profunda y práctica, vas a amar estar en este Clan.",
             "grupo-peru", "David Montoya con cinco compañeros de viaje, abrazados frente a unas ruinas incas en Perú",
             acciones='{{WA}}<a class="enlace-flecha" href="#grupos">Ver los grupos</a>', posicion="center 62%")
         + """
@@ -39,8 +39,8 @@ PAGINA = {
   <div class="envoltura dos-col">
     """ + ronda("tú", "Seis lugares en círculo alrededor del sello de La Cima del Alma; uno está libre para ti") + """
     <div>
-      <h2>Seis lugares. Uno es tuyo.</h2>
-      <p class="lead">Aquí nadie se pierde en la multitud. Todos hablan, todos son escuchados.</p>
+      <h2>Somos máximo seis, y uno de esos lugares es para ti.</h2>
+      <p class="lead">En un grupo pequeño nadie se esconde: cada quien habla, y cada quien es escuchad@.</p>
     </div>
   </div>
 </section>
@@ -90,7 +90,7 @@ PAGINA = {
     <ol class="pasos">
       <li><h3>Me escribes</h3><p>Por WhatsApp, y me dices si quieres clases, círculos o ambos.</p></li>
       <li><h3>Te anoto</h3><p>Quedas en la lista de espera, sin compromiso.</p></li>
-      <li><h3>Te aviso</h3><p>Cuando abra un grupo, te cuento fechas y precio antes que a nadie.</p></li>
+      <li><h3>Te aviso</h3><p>Cuando abra un grupo, te escribo primero a ti con fechas y precio.</p></li>
     </ol>
   </div>
 </section>
@@ -111,7 +111,7 @@ PAGINA = {
         "cuerpo": portada(
             "",
             "The Clan: heal in a group, without getting lost",
-            "Classes and circles for empathic souls. Small groups on purpose. The waiting list is open. Groups are held in Spanish.",
+            "If you're drawn to mysticism, to understanding the mechanics of your energy, to ancestral knowledge and to knowing yourself in a deep and practical way, you'll love being in this Clan. Groups are held in Spanish.",
             "grupo-peru", "David Montoya with five travel companions, arm in arm in front of Inca ruins in Peru",
             acciones='{{WA}}<a class="enlace-flecha" href="#groups">See the groups</a>', posicion="center 62%")
         + """
@@ -119,8 +119,8 @@ PAGINA = {
   <div class="envoltura dos-col">
     """ + ronda("you", "Six places in a circle around the La Cima del Alma seal; one is free for you") + """
     <div>
-      <h2>Six places. One is yours.</h2>
-      <p class="lead">Nobody gets lost in the crowd here. Everyone speaks, everyone is heard.</p>
+      <h2>We are six at most, and one of those places is for you.</h2>
+      <p class="lead">In a small group nobody hides: each person speaks, and each person is heard.</p>
     </div>
   </div>
 </section>
@@ -170,7 +170,7 @@ PAGINA = {
     <ol class="pasos">
       <li><h3>You message me</h3><p>On WhatsApp, and tell me if you want classes, circles or both.</p></li>
       <li><h3>I add you</h3><p>You're on the waiting list, with no commitment.</p></li>
-      <li><h3>I let you know</h3><p>When a group opens, you hear dates and price before anyone else.</p></li>
+      <li><h3>I let you know</h3><p>When a group opens, I write to you first with dates and price.</p></li>
     </ol>
   </div>
 </section>
