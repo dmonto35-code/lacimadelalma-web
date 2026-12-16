@@ -185,13 +185,13 @@ ESCALONES = {
 
 # Una línea que explica cada escalón (se muestra en Sanación Integral).
 ESCALONES_TXT = {
-    "es": ["Limpiar tu campo y equilibrar tus chakras, para que tengas fuerza para empezar.",
+    "es": ["Limpiar tu campo y equilibrar tus centros, para fundamentar tu proceso.",
            "Volver a tu cuerpo y salir del piloto automático.",
            "Elaborar tus duelos, sanar tu autoestima, tus heridas de infancia y tus traumas.",
            "Poner límites y dejar de cargar con todos.",
            "Construir tu soberanía energética y activar tu poder sutil, para usarlo con armonía.",
            "Formarte como terapeuta para acompañar a otros."],
-    "en": ["Clearing your field and balancing your chakras, so you have the strength to begin.",
+    "en": ["Clearing your field and balancing your centers, to ground your process.",
            "Coming back to your body and out of autopilot.",
            "Working through your grief, healing your self-esteem, your childhood wounds and your traumas.",
            "Setting boundaries and no longer carrying everyone.",
