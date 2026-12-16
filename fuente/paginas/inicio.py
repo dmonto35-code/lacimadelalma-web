@@ -28,7 +28,7 @@ TXT = {
         "cam_lead": "Todos los caminos empiezan con una conversación.",
         "dest_etiqueta": "El camino principal",
         "dest_h3": "Sanación Integral 1 a 1",
-        "dest_txt": "Una hora para leer tu energía y ver qué te pesa. Si seguimos, armamos tu plan de 5, 7 o 9 sesiones, y esa cita es de obsequio.",
+        "dest_txt": "Una hora para leer tu energía y ver qué te pesa. Si seguimos, la cita para armar tu plan de 5, 7 o 9 sesiones te la regalo.",
         "dest_alt": "David Montoya tocando un cuenco tibetano en una sesión",
         "dest_link": "Ver cómo es el proceso",
         "filas": [
@@ -79,7 +79,7 @@ TXT = {
         "cam_lead": "Every path starts with a conversation.",
         "dest_etiqueta": "The main path",
         "dest_h3": "One-to-one Integral Healing",
-        "dest_txt": "One hour to read your energy and see what weighs on you. If we continue, we build your plan of 5, 7 or 9 sessions, and that session is a gift.",
+        "dest_txt": "One hour to read your energy and see what weighs on you. If we continue, the session to build your plan of 5, 7 or 9 sessions is on me.",
         "dest_alt": "David Montoya playing a Tibetan singing bowl in a session",
         "dest_link": "See how the process works",
         "filas": [
