@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Página «sanacion» (español e inglés).
 
-v4 «Sobria»: portada (cascada, con precio junto al botón) → claro (retrato + 4 cuerpos)
+v4 «Sobria»: portada (cristales, con precio junto al botón) → claro (retrato + 4 cuerpos)
 → foto ancha → piedra (proceso) → noche (para quién + precio) → papel (testimonios)
 → piedra (preguntas, en acordeón) → cierre. El CSS del acordeón vive en src/extra/servicios.css.
 """
@@ -37,7 +37,7 @@ _T = {
     "es": {
         "portada": ("Sanación Integral para ir a la raíz",
                     "Integramos tus heridas para transformar el veneno que te habita en la medicina que te empodera. Un contenedor seguro, de amor incondicional y sin juicios, en Medellín o en línea.",
-                    "David Montoya, Sanador Integral, sonriendo frente a una cascada en medio del bosque"),
+                    "Manos de David Montoya, Sanador Integral, ordenando cristales para una sesión"),
         "ancla": "proceso", "ancla_txt": "Así es el proceso",
         "dato": "<strong>Primera cita de 1 hora: $258.000.</strong> Si sigues, la cita de tu plan es de obsequio.",
         "retrato_alt": "Retrato de David Montoya riendo, con camisa blanca",
@@ -63,7 +63,7 @@ _T = {
     "en": {
         "portada": ("Integral Healing to go to the root",
                     "We integrate your wounds to turn the poison that lives in you into the medicine that empowers you. A safe container of unconditional love, free of judgment, in Medellín or online, in English too.",
-                    "David Montoya, Integral Healer, smiling in front of a waterfall in the forest"),
+                    "Hands of David Montoya, Integral Healer, arranging crystals for a session"),
         "ancla": "process", "ancla_txt": "How the process works",
         "dato": "<strong>First 1-hour session: COP 258,000.</strong> If you continue, your plan session is a gift.",
         "retrato_alt": "Portrait of David Montoya laughing, in a white shirt",
@@ -96,7 +96,7 @@ def _cuerpo(i):
     para = "".join(f"<li>{x}</li>" for x in t["para"])
     h1, lead, alt = t["portada"]
     ch, cp, calt = t["cierre"]
-    return (portada(None, h1, lead, "cascada", alt, posicion="center 72%",
+    return (portada(None, h1, lead, "cristales", alt, posicion="center 40%",
                     acciones=f'{{{{WA}}}}<a class="enlace-flecha" href="#{t["ancla"]}">{t["ancla_txt"]}</a>',
                     extra=f'<p class="dato-cita">{t["dato"]}</p>')
             + f"""
@@ -157,7 +157,7 @@ PAGINA = {
         "titulo": "Sanación Integral 1 a 1 en Medellín y en línea",
         "descripcion": "Sanación Integral 1 a 1 con David Montoya, en Medellín o en línea: lectura energética, plan de obsequio y acompañamiento. Primera cita: $258.000.",
         "wa": "Hola David, vengo de la web (Sanación Integral) y quiero agendar mi primera cita.",
-        "imagen": "img/cascada.jpg",
+        "imagen": "img/cristales.jpg",
         "faq": _FAQ_ES,
         "jsonld_extra": {
             "@type": "Service",
@@ -174,7 +174,7 @@ PAGINA = {
         "titulo": "Integral Healing sessions in Medellín and online",
         "descripcion": "One-to-one Integral Healing with David Montoya, in Medellín or online: energy reading, a personal plan and close support. First session: COP 258,000.",
         "wa": "Hi David, I found your website (Integral Healing) and I'd like to book my first session.",
-        "imagen": "img/cascada.jpg",
+        "imagen": "img/cristales.jpg",
         "faq": _FAQ_EN,
         "jsonld_extra": {
             "@type": "Service",
