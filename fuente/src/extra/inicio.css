@@ -17,3 +17,15 @@
   .indice.filas.cuatro { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .camino.con-texto li { min-height: calc(190px + var(--i) * 52px); }
 }
+/* Escalera de 6 (Momento 0 + Base + 4 escalones), solo en Sanación */
+.camino.con-texto li { margin-left: calc(var(--i) * 6%); }
+.camino.con-texto li:nth-child(1) { --i: 0; --c: #f1f3f2 !important; color: var(--tinta); }
+.camino.con-texto li:nth-child(2) { --i: 1; --c: #e9edeb !important; color: var(--tinta); }
+.camino.con-texto li:nth-child(3) { --i: 2; --c: #d3dfdd !important; color: var(--tinta); }
+.camino.con-texto li:nth-child(4) { --i: 3; --c: #aac3c1 !important; color: var(--tinta); }
+.camino.con-texto li:nth-child(5) { --i: 4; --c: #4f8487 !important; color: #fff; }
+.camino.con-texto li:nth-child(6) { --i: 5; --c: var(--acento) !important; color: #fff; }
+@media (min-width: 960px) {
+  .camino.con-texto { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .camino.con-texto li { margin-left: 0; min-height: calc(190px + var(--i) * 44px); }
+}

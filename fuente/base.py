@@ -176,24 +176,26 @@ def logos():
 
 
 ESCALONES = {
-    "es": [("Base", "Habitarte"), ("Escalón 1", "Procesar el pasado y Sanar"), ("Escalón 2", "Armonizar tus vínculos"),
+    "es": [("Momento 0", "Sanar tu energía"), ("Base", "Habitarte"), ("Escalón 1", "Procesar el pasado y Sanar"), ("Escalón 2", "Armonizar tus vínculos"),
            ("Escalón 3", "Despertar tus dones"), ("Escalón 4", "Acompañar a otros")],
-    "en": [("Base", "Inhabit yourself"), ("Step 1", "Process the past and heal"), ("Step 2", "Harmonize your bonds"),
+    "en": [("Moment 0", "Heal your energy"), ("Base", "Inhabit yourself"), ("Step 1", "Process the past and heal"), ("Step 2", "Harmonize your bonds"),
            ("Step 3", "Awaken your gifts"), ("Step 4", "Accompany others")],
 }
 
 
 # Una línea que explica cada escalón (se muestra en Sanación Integral).
 ESCALONES_TXT = {
-    "es": ["Volver a tu cuerpo y salir del piloto automático.",
-           "Elaborar tus duelos, sanar tu autoestima y tus heridas de infancia, entre otras.",
+    "es": ["Limpiar tu campo y equilibrar tus chakras, para que tengas fuerza para empezar.",
+           "Volver a tu cuerpo y salir del piloto automático.",
+           "Elaborar tus duelos, sanar tu autoestima, tus heridas de infancia y tus traumas.",
            "Poner límites y dejar de cargar con todos.",
-           "Construir tu soberanía energética y activar tu poder sutil, para que lo que sientes de los demás no te desborde.",
+           "Construir tu soberanía energética y activar tu poder sutil, para usarlo con armonía.",
            "Formarte como terapeuta para acompañar a otros."],
-    "en": ["Coming back to your body and out of autopilot.",
-           "Working through your grief, healing your self-esteem and your childhood wounds, among others.",
+    "en": ["Clearing your field and balancing your chakras, so you have the strength to begin.",
+           "Coming back to your body and out of autopilot.",
+           "Working through your grief, healing your self-esteem, your childhood wounds and your traumas.",
            "Setting boundaries and no longer carrying everyone.",
-           "Building your energetic sovereignty and activating your subtle power, so what you feel from others doesn't overwhelm you.",
+           "Building your energetic sovereignty and activating your subtle power, to use it in harmony.",
            "Training as a therapist to accompany others."],
 }
 
@@ -201,8 +203,8 @@ ESCALONES_TXT = {
 def camino(idioma, con_texto=False):
     """Los escalones del método: suben de verdad (en celular cada uno se corre a la derecha).
     con_texto=True agrega la línea que explica cada escalón."""
-    colores = ["var(--claro)", "var(--menta)", "var(--salvia)", "var(--amarillo)", "var(--durazno)"]
-    txt = ESCALONES_TXT[idioma] if con_texto else [""] * 5
+    colores = ["var(--claro)", "var(--menta)", "var(--salvia)", "var(--amarillo)", "var(--durazno)", "var(--teal)"]
+    txt = ESCALONES_TXT[idioma] if con_texto else [""] * len(ESCALONES[idioma])
     clase = "camino con-texto" if con_texto else "camino"
     return f'<ol class="{clase}">' + "".join(
         f'<li style="--c:{colores[n]}"><span class="num">{a}</span><h3>{b}</h3>'
