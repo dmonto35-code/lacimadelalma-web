@@ -215,8 +215,8 @@ PAGINA = {
     "es": {
         "url": "/",
         "menu": "Inicio",
-        "titulo": "Sanador Integral en Medellín y en línea | David Montoya",
-        "descripcion": "Sanación Integral 1 a 1 con David Montoya, Sanador Integral en Medellín y en línea. Vamos a la raíz de lo que cargas para que, por fin, puedas soltarlo.",
+        "titulo": "La Cima del Alma | David Montoya, Sanador Integral en Medellín y en línea",
+        "descripcion": "La Cima del Alma: Sanación Integral 1 a 1 con David Montoya, Sanador Integral en Medellín y en línea. Vamos a la raíz de lo que cargas para que, por fin, puedas soltarlo.",
         "wa": "Hola David, vengo de tu página web y quiero pedir una primera cita.",
         "imagen": "img/sacsayhuaman.jpg",
         "cuerpo": _cuerpo("es"),
@@ -224,8 +224,8 @@ PAGINA = {
     "en": {
         "url": "/en/",
         "menu": "Home",
-        "titulo": "Integral Healer in Medellín and online | David Montoya",
-        "descripcion": "One-to-one Integral Healing with David Montoya, Integral Healer in Medellín and online. We go to the root of what you carry so you can finally let it go.",
+        "titulo": "La Cima del Alma | David Montoya, Integral Healer in Medellín and online",
+        "descripcion": "La Cima del Alma: one-to-one Integral Healing with David Montoya, Integral Healer in Medellín and online. We go to the root of what you carry so you can finally let it go.",
         "wa": "Hi David, I found your website and I'd like to book a first session.",
         "imagen": "img/sacsayhuaman.jpg",
         "cuerpo": _cuerpo("en"),

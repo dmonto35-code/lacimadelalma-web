@@ -13,7 +13,7 @@ import sys
 from datetime import date
 from urllib.parse import quote
 
-from contenido import PAGINAS, COMUN, WA_NUMERO, REDES, INSTAGRAM
+from contenido import PAGINAS, COMUN, WA_NUMERO, REDES, INSTAGRAM, HOTMART
 
 RAIZ = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(RAIZ, "src")
@@ -126,9 +126,10 @@ def armar(clave, idioma):
     }
     jsonld["@graph"][0]["image"] = [BASE + "/img/david-cuenco.jpg", BASE + "/img/logo-completo.png"]
     jsonld["@graph"][1]["image"] = BASE + "/img/retrato.jpg"
-    jsonld["@graph"][1]["sameAs"] = [INSTAGRAM]
+    jsonld["@graph"][1]["sameAs"] = [INSTAGRAM, HOTMART]
     jsonld["@graph"].append({
         "@type": "WebSite", "@id": BASE + "/#sitio", "url": BASE + "/", "name": "La Cima del Alma",
+        "alternateName": ["lacimadelalma", "La Cima del Alma, David Montoya"],
         "inLanguage": ["es", "en"], "publisher": {"@id": BASE + "/#negocio"},
     })
     if clave != "inicio":
