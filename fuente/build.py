@@ -108,6 +108,7 @@ def armar(clave, idioma):
                 "image": BASE + "/img/logo-completo.png",
                 "logo": BASE + "/img/simbolo-teal.png",
                 "description": c["descripcion_negocio"],
+                "disambiguatingDescription": "La Cima del Alma (lacimadelalma.com) es el espacio de Sanación Integral de David Montoya en Medellín y en línea. No es una clínica ni un servicio de psicología.",
                 "telephone": "+" + WA_NUMERO,
                 "priceRange": "$$",
                 "address": {"@type": "PostalAddress", "addressLocality": "Medellín", "addressCountry": "CO"},
